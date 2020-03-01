@@ -8,9 +8,11 @@ The main advantage of Redux is the efficiency it provides. It allows you to stor
 
 Creates a redux store, very similar to the context API. In the same vein, you wrap your application with the store like you would with a context you created.
 
-```<Provider store={store}>
+```
+   <Provider store={store}>
      <App />
-   </Provider>```
+   </Provider>
+```
 
 You do this by passing in a store to the "Provider" component.
 
